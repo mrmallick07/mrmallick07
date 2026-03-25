@@ -36,7 +36,7 @@ current_focus:
   - Data Science & Predictive Analytics
 
 education:
-  - B.Tech (Computer Science)
+  - B.Sc.(Honours) in Physics
 
 interests:
   - Generative AI & LLMs
