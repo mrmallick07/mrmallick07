@@ -20,6 +20,8 @@ I’m Hannan, an MSc Astrophysics student at Presidency University, Kolkata, wit
 ### [Gravitational N-Body Dynamics](https://github.com/mrmallick07/gravitational-nbody-simulation)
 *A Computational Study of Orbital Evolution, Numerical Stability and Chaos*
 
+**[Launch Orbit Lab — Interactive 3D Simulator](https://mrmallick07.github.io/gravitational-nbody-simulation/)**
+
 How much can an orbit drift when its energy barely changes? I compared Leapfrog and Velocity Verlet with RK4 and forward Euler in Newtonian gravitational simulations. I tested conservation laws and numerical convergence, then explored sensitivity to initial conditions in three-body systems and the evolution of stellar clusters.
 
 > **1,000 orbits · 128 steps per orbit**<br>
